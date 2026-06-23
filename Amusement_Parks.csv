@@ -1,0 +1,75 @@
+﻿Park_ID,Amusement_Park,Location_City,Location_State,Latitude,Longitude,Operator,Attraction_Count,Status,Patroned_Acres,Roller_Coaster_Count
+1,Tropic Falls Theme Park,Foley,Alabama,34.37376556,-87.65802472,Creek Indian Enterprises Development Authority (CIEDA),23,Operating,520,3
+2,Magic Springs Theme and Water Park,Hot Springs,Arkansas,34.51944444,-93.01583333,"Premier Parks, LLC",38,Operating,200,5
+3,California's Great America,Santa Clara,California,37.39594444,-121.97225,Six Flags,42,Operating,112,9
+4,Disney California Adventure,Anaheim,California,33.80611111,-117.9194444,Disney,34,Operating,72,2
+5,Disneyland,Anaheim,California,33.8125,-117.9188889,Disney,55,Operating,85,4
+6,Knott's Berry Farm,Buena Park,California,33.84416667,-118.0002778,Six Flags,43,Operating,57,10
+7,Legoland California,Carlsbad,California,33.12666667,-117.3111111,Merlin Entertainments,60,Operating,128,4
+8,Santa Cruz Beach Boardwalk,Santa Cruz,California,36.96416667,-122.0177778,Santa Cruz Seaside Company,35,Operating,24,3
+9,SeaWorld San Diego,San Diego,California,32.76583333,-117.2272222,United Parks & Resorts,16,Operating,189,5
+10,Six Flags Discovery Kingdom,Vallejo,California,38.13777778,-122.23,Six Flags,40,Operating,135,10
+11,Six Flags Magic Mountain,Valencia,California,34.427,-118.597,Six Flags,40,Operating,260,19
+12,Universal Studios Hollywood,Universal City,California,34.13651806,-118.3560511,Universal,10,Operating,80,3
+13,Elitch Gardens,Denver,Colorado,39.75055556,-105.0111111,"Premier Parks, LLC",40,Operating,65,6
+14,Lake Compounce,Bristol,Connecticut,41.64166667,-72.92333333,Herschend,44,Operating,332,5
+15,Busch Gardens Tampa Bay,Tampa,Florida,28.0375,-82.4225,United Parks & Resorts,28,Operating,335,9
+16,Legoland Florida,Winter Haven,Florida,27.98917222,-81.68993611,Merlin Entertainments,24,Operating,145,4
+17,SeaWorld Orlando,Orlando,Florida,28.41083333,-81.4625,United Parks & Resorts,18,Operating,200,8
+18,Universal Epic Universe,Orlando,Florida,28.4422,-81.449,Universal,16,Operating,110,4
+19,Universal's Islands of Adventure,Orlando,Florida,28.47166667,-81.47138889,Universal,18,Operating,101,5
+20,Universal Studios Florida,Orlando,Florida,28.4752,-81.467,Universal,15,Operating,107,4
+21,Walt Disney World - Disney's Animal Kingdom,Lake Buena Vista,Florida,28.35805556,-81.59,Disney,19,Operating,500,1
+22,Walt Disney World - Disney's Hollywood Studios,Lake Buena Vista,Florida,28.3575,-81.56,Disney,23,Operating,154,3
+23,Walt Disney World - Epcot,Lake Buena Vista,Florida,28.37111111,-81.55,Disney,41,Operating,300,1
+24,Walt Disney World - Magic Kingdom,Lake Buena Vista,Florida,28.41861111,-81.58111111,Disney,41,Operating,142,5
+25,Six Flags Over Georgia,Austell,Georgia,33.76787,-84.55065,Six Flags,43,Operating,290,13
+26,Wild Adventures,Valdosta,Georgia,30.72,-83.32333333,Herschend,15,Operating,170,6
+27,Silverwood Theme Park,Athol,Idaho,47.9085,-116.705,Herschend,22,Operating,413,7
+28,Six Flags Great America,Gurnee,Illinois,42.3675,-87.93444444,Six Flags,44,Operating,275,16
+29,Holiday World,Santa Claus,Indiana,38.119,-86.916,Koch Development Corporation,49,Operating,125,6
+30,Indiana Beach,Monticello,Indiana,40.79,-86.77,IB Parks & Entertainment,43,Operating,10,7
+31,Adventureland,Altoona,Iowa,41.65444694,-93.49988611,Herschend,50,Operating,180,7
+32,Lost Island Theme Park,Waterloo,Iowa,42.440575,-92.30747,The Bertch Family,26,Operating,90,4
+33,Kentucky Kingdom,Louisville,Kentucky,38.19542694,-85.747245,Herschend,55,Operating,67,6
+34,Funtown Splashtown U.S.A.,Saco,Maine,43.52725,-70.42764,Violet Cormier,27,Operating,25,2
+35,Six Flags New England,Agawam,Massachusetts,42.0377,-72.6157,Six Flags,62,Operating,235,12
+36,Michigan's Adventure,Muskegon,Michigan,43.3474,-86.2789,Enchanted Parks,37,Operating,250,7
+37,Nickelodeon Universe,Bloomington,Minnesota,44.85416667,-93.24222222,Triple Five Group,27,Operating,7,5
+38,Valleyfair!,Shakopee,Minnesota,44.79874167,-93.45336944,Enchanted Parks,41,Operating,90,8
+39,Silver Dollar City,Branson,Missouri,36.6671,-93.3389,Herschend,31,Operating,61,8
+40,Six Flags St. Louis,Eureka,Missouri,38.514,-90.676,Enchanted Parks,33,Operating,323,10
+41,Worlds of Fun,Kansas City,Missouri,39.17733333,-94.48902778,Enchanted Parks,43,Operating,235,8
+42,Las Vegas Strip Entertainment District,Las Vegas,Nevada,36.12905463,-115.1653667,Misc,24,Operating,,3
+43,Canobie Lake Park,Salem,New Hampshire,42.795,-71.25027778,Three families,53,Operating,59,4
+44,Story Land,Glen,New Hampshire,44.11611111,-71.18277778,Herschend,30,Operating,35,2
+45,Nickelodeon Universe Theme Park,East Rutherford,New Jersey,44.85416667,-93.24222222,Triple Five Group,27,Operating,7,5
+46,Six Flags Great Adventure,Jackson,New Jersey,40.1375,-74.44,Six Flags,47,Operating,160,15
+47,Cliff's Amusement Park,Albuquerque,New Mexico,35.14494,-106.58938,Hammond Family,25,Operating,15,3
+48,Legoland New York,Goshen,New York,41.37805556,-74.31333333,Merlin Entertainments,17,Operating,150,2
+49,Coney Island Amusement District,Brooklyn,New York,40.57397194,-73.97847889,"Multiple (Central Amusement International, LLC, Dennis Vourderis and Steve Vourderis)",50,Operating,14.5,8
+50,Playland Park,Rye,New York,40.96583333,-73.67388889,Westchester County Government,47,Operating,280,5
+51,Seabreeze,Rochester,New York,43.23304,-77.54321,Norris family,25,Operating,35,4
+52,Six Flags Darien Lake,Darien Center,New York,42.92851,-78.38488,Six Flags,45,Operating,1200,8
+53,Six Flags Great Escape,Queensbury,New York,43.35099111,-73.69011194,Enchanted Parks,34,Operating,351,6
+54,Carowinds,Charlotte,North Carolina,35.10277778,-80.94166667,Six Flags,42,Operating,407,14
+55,Cedar Point,Sandusky,Ohio,41.48,-82.6825,Six Flags,70,Operating,400,18
+56,Kings Island,Mason,Ohio,39.34478611,-84.26860833,Six Flags,49,Operating,364,15
+57,Frontier City,Oklahoma City,Oklahoma,35.5848,-97.441,Six Flags,28,Operating,55,5
+58,Dorney Park & Wildwater Kingdom,Allentown,Pennsylvania,40.57794167,-75.53152778,Six Flags,44,Operating,200,8
+59,Dutch Wonderland,Lancaster,Pennsylvania,40.0277,-76.2184,Herschend,34,Operating,48,3
+60,Hersheypark,Hershey,Pennsylvania,40.28805556,-76.65694444,Hershey,73,Operating,121,14
+61,Kennywood,West Mifflin,Pennsylvania,40.3875,-79.86333333,Herschend,45,Operating,80,8
+62,Knoebels Amusement Resort,Elysburg,Pennsylvania,40.879,-76.505,Knoebel family,58,Operating,45,6
+63,Sesame Place,Langhorne,Pennsylvania,40.185,-74.87194444,United Parks & Resorts,26,Operating,14,2
+64,Waldameer,Erie,Pennsylvania,42.10861111,-80.15555556,Laine Nelson,49,Operating,34,6
+65,Dollywood,Pigeon Forge,Tennessee,35.80583333,-83.52888889,Herschend,50,Operating,168,10
+66,Cotaland,Austin,Texas,30.137,-97.641,Circuit of the Americas (COTA),10,Operating,30,6
+67,SeaWorld San Antonio,San Antonio,Texas,29.4584,-98.6998,United Parks & Resorts,15,Operating,250,8
+68,Six Flags Fiesta Texas,San Antonio,Texas,29.5995,-98.6094,Six Flags,40,Operating,220,12
+69,Six Flags Over Texas,Arlington,Texas,32.7557,-97.07022222,Six Flags,45,Operating,212,14
+70,Lagoon,Farmington,Utah,40.98555556,-111.8947222,Lagoon Corporation,54,Operating,95,10
+71,Busch Gardens Williamsburg,Williamsburg,Virginia,37.23472222,-76.64444444,United Parks & Resorts,53,Operating,422,11
+72,Kings Dominion,Doswell,Virginia,37.84,-77.445,Six Flags,44,Operating,400,13
+73,Wild Waves Theme & Water Park,Federal Way,Washington,47.2725,-122.3115,"Premier Parks, LLC",23,Operating,70,4
+74,Mt. Olympus Water & Theme Park,Wisconsin Dells,Wisconsin,43.615145,-89.78938194,Nick Laskaris and family,51,Operating,200,5

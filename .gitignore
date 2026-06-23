@@ -1,0 +1,12 @@
+# ZCTA shapefile is too large for GitHub (94MB). See README for download instructions.
+cb_2020_us_zcta520_500k.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Outputs
+*.html
+*.png
